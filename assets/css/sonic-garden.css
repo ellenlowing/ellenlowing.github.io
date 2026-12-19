@@ -1,0 +1,11 @@
+.sonic-page .project-intro{padding-bottom:30px}
+.sonic-page .page-frame{max-width:1380px;margin:12px auto}
+.sonic-overview{max-width:60ch}
+.sonic-story{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
+.sonic-story h2{margin-bottom:8px}
+.sonic-story>.prose>p{font:400 16px/1.65 'DM Sans',sans-serif;color:#ccc}
+.sonic-story .damage-sidenote{margin-top:6px}
+.sonic-story figure{width:100%;max-width:320px;justify-self:end}
+.clip-frame video{display:block;width:100%;height:auto}
+.sonic-specs{margin:60px 0 40px}
+@media(max-width:700px){.sonic-story{grid-template-columns:minmax(0,1fr);gap:28px}.sonic-story figure{justify-self:center;max-width:280px}.sonic-story>.prose>p{font-size:15px}.sonic-page .page-frame{margin:8px}}
